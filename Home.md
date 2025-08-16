@@ -1,1 +1,1 @@
-Welcome to the fm-hub wiki!
+The Git for this project is handled using [gfr (Git Flow assistant for Rahmasir)](https://github.com/rahmasir/gfr).
